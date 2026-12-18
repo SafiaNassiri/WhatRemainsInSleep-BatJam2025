@@ -2,6 +2,8 @@
 
 **What Remains in Sleep** is a 2D narrative puzzle-horror game made in Godot. You wake up in a strange, looping place with no memory of how you got there. Something is wrong. Time is stuck. The walls remember things you do not.
 
+Try the game here: [What Remains in Sleep](https://bluekillspop.itch.io/what-remains-in-sleep)
+
 ## About the Game
 
 In *What Remains in Sleep*, you play as a lost soul trapped in a shifting, looping memory. Explore a haunted interior space where each run reveals more about your past. Interact with objects to uncover memory fragments, collect hidden items, and piece together the story before the loop resets again.
